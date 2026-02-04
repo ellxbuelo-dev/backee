@@ -1,0 +1,6 @@
+@Hello_world_1245_HostAddress = http://localhost:5181
+
+GET {{Hello_world_1245_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
